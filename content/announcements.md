@@ -10,6 +10,14 @@
   Delete the old ones whenever you like — nothing else depends on them.
 -->
 
+## 2026-11-30 — Independence, Conditional Probability, and Binomial Experiments Review posted
+
+There are new files on the course website.
+
+Newly posted:
+- Exam material: Independence, Conditional Probability, and Binomial Experiments Review
+- Handouts: Independence, Conditional Probability, and Binomial Experiments Review
+
 ## 2026-11-17 — Probability Review Solutions posted
 
 There are new files on the course website.
