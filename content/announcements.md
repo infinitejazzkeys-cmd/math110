@@ -10,6 +10,22 @@
   Delete the old ones whenever you like — nothing else depends on them.
 -->
 
+## 2026-12-07 — New material posted
+
+There are new files on the course website.
+
+Newly posted:
+- Exam material: Probability by Counting Review Solutions
+- Exam material: Independence, Conditional Probability, and Binomial Experiments Review Solutions
+- Exam material: Practice Final Exam
+- Handouts: Probability by Counting Review Solutions
+- Handouts: Independence, Conditional Probability, and Binomial Experiments Review Solutions
+- Lecture slides: Statistics
+
+Updated:
+- Exam material: Independence, Conditional Probability, and Binomial Experiments Review
+- Handouts: Independence, Conditional Probability, and Binomial Experiments Review
+
 ## 2026-11-30 — Independence, Conditional Probability, and Binomial Experiments Review posted
 
 There are new files on the course website.
