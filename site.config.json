@@ -20,7 +20,7 @@
 
   "grading": [
     { "component": "Midterm Exam 1", "weight": 26 },
-    { "component": "Homework (6 assignments)", "weight": 48 },
+    { "component": "Homework (4 assignments)", "weight": 48 },
     { "component": "Final Exam (cumulative)", "weight": 26 }
   ],
 
@@ -34,9 +34,7 @@
     { "date": "2026-11-04", "label": "Homework 3 resubmissions due", "kind": "resub" },
     { "date": "2026-11-04", "label": "Midterm Exam 1", "kind": "exam", "detail": "Covers Counting and Probability. 1 hour." },
     { "date": "2026-11-18", "label": "Midterm Exam 1", "kind": "exam", "detail": "Covers Counting and Probability. 1 hour." },
-    { "date": "2026-11-30", "label": "Homework 5 due", "kind": "homework" },
-    { "date": "2026-12-07", "label": "Homework 6 due", "kind": "homework" },
-    { "date": "2026-12-07", "label": "Homework 5 resubmissions due", "kind": "resub" },
+    { "date": "2026-12-07", "label": "All homework due", "kind": "homework", "detail": "No resubmissions." },
     { "date": "2026-12-09", "label": "Final Exam", "kind": "exam", "detail": "Cumulative. 2 hours." }
   ],
 
@@ -55,12 +53,12 @@
     { "week": 6, "date": "2026-11-11", "day": "Wed", "content": "No class — Veterans Day" },
     { "week": 6, "date": "2026-11-13", "day": "Fri", "content": "Make-up class: Counting review" },
     { "week": 7, "date": "2026-11-16", "day": "Mon", "content": "Probability review" },
-    { "week": 7, "date": "2026-11-18", "day": "Wed", "content": "Midterm Exam 1, begin Statistics unit", "highlight": true },
+    { "week": 7, "date": "2026-11-18", "day": "Wed", "content": "Midterm Exam 1", "highlight": true },
     { "week": 8, "date": "2026-11-23", "day": "Mon", "content": "Midterm Exam 1 follow-up, Probability by Counting review" },
     { "week": 8, "date": "2026-11-25", "day": "Wed", "content": "No class — holiday" },
-    { "week": 9, "date": "2026-11-30", "day": "Mon", "content": "HW5 due, Independence, Conditional Probability, and Binomial Experiments review" },
-    { "week": 9, "date": "2026-12-02", "day": "Wed", "content": "Descriptive Statistics, Random Variables and Histograms" },
-    { "week": 10, "date": "2026-12-07", "day": "Mon", "content": "HW5 resubmissions due, HW6 due, Normal Distributions, Final Exam review" },
+    { "week": 9, "date": "2026-11-30", "day": "Mon", "content": "Independence, Conditional Probability, and Binomial Experiments review" },
+    { "week": 9, "date": "2026-12-02", "day": "Wed", "content": "Independence, Conditional Probability, and Binomial Experiments review, continued" },
+    { "week": 10, "date": "2026-12-07", "day": "Mon", "content": "All homework due, brief overview of Statistics" },
     { "week": 10, "date": "2026-12-09", "day": "Wed", "content": "Final Exam", "highlight": true }
   ]
 }

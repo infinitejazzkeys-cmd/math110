@@ -290,7 +290,7 @@ for (const cat of CATS) {
 }
 
 /* ---- category pages ---- */
-const hwTotal = cfg.deadlines.filter(d => d.kind === 'homework').length;
+const hwTotal = cfg.deadlines.filter(d => d.kind === 'homework' && /^Homework \d+ due$/.test(d.label)).length;
 
 for (const cat of CATS) {
   const items = scanned[cat.key];
