@@ -10,6 +10,13 @@
   Delete the old ones whenever you like — nothing else depends on them.
 -->
 
+## 2026-12-09 — Practice Final Exam Solutions posted
+
+There is a new file on the course website.
+
+Newly posted:
+- Exam material: Practice Final Exam Solutions
+
 ## 2026-12-07 — New material posted
 
 There are new files on the course website.
