@@ -33,7 +33,7 @@ if (!tryGit('rev-parse', '--git-dir').ok) {
 /* --- never let private email files reach the public repo ---------------- */
 // .gitignore already covers these; this is the backstop in case it is edited
 // or a file gets force-added. Student addresses and a password must not ship.
-const PRIVATE = ['mail.config.json', 'mail.cred.xml', 'email-draft.txt'];
+const PRIVATE = ['mail.config.json', 'mail.cred.xml', 'email-draft.txt', 'MATH 110 site PASSWORD.txt'];
 const tracked = git('ls-files').split('\n').filter(Boolean);
 const leaked = PRIVATE.filter(f => tracked.includes(f));
 

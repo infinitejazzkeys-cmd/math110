@@ -14,8 +14,7 @@
 
   "units": [
     { "name": "Counting", "topics": ["Sets", "The Fundamental Principle of Counting", "Factorials", "Permutations", "Combinations", "Counting Arguments"] },
-    { "name": "Probability", "topics": ["Sample Spaces and Events", "Probability by Counting", "Mutually Exclusive Events and the Addition Rule", "Independence and the Multiplication Rule", "Conditional Probability", "Binomial Experiments"] },
-    { "name": "Statistics", "topics": ["Populations and Samples", "Qualitative and Quantitative Variables", "Descriptive Statistics", "Frequency Histograms", "Experimental Probability", "Relative-Frequency Histograms", "Measures of Center", "Measures of Spread", "Normal Distributions", "Z-Scores and Z-Tables"] }
+    { "name": "Probability", "topics": ["Sample Spaces and Events", "Probability by Counting", "Mutually Exclusive Events and the Addition Rule", "Independence and the Multiplication Rule", "Conditional Probability", "Binomial Experiments"] }
   ],
 
   "grading": [

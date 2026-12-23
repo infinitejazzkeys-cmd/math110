@@ -17,7 +17,7 @@ This course provides an introduction to mathematical reasoning skills essential 
 in healthcare and the sciences. Emphasis is placed on careful reasoning, problem-solving,
 and the ability to interpret and communicate quantitative information.
 
-The course covers three units: **Counting**, **Probability**, and **Statistics**.
+The course covers two units: **Counting** and **Probability**.
 
 ## Class Meetings
 
@@ -39,17 +39,14 @@ The final exam is 2 hours and cumulative, worth 26% of your grade. It will be ad
 ## Homework
 
 In each instructional week, a worksheet will be distributed at the end of class on Wednesday
-and is due at the beginning of class the following Monday. The one exception is Homework 5:
-since there is no class on Wednesday, November 25, it will be distributed at the end of class on
-Monday, November 23, and is due at the beginning of class on Monday, November 30. There are 6
-assignments, together worth 48% of your grade.
+and is due at the beginning of class the following Monday. There are 4 assignments,
+together worth 48% of your grade.
 
 ## Resubmission Policy
 
 Each homework assignment may be resubmitted **once**, subject to the conditions below.
 Resubmissions are due at the beginning of class one week after the graded assignment is
-returned, or at the next class meeting if there is no class that day. Homework 6, which is
-due at the end of the term, cannot be resubmitted. Correct resubmissions earn back full points.
+returned, or at the next class meeting if there is no class that day. Correct resubmissions earn back full points.
 
 To be eligible for resubmission, **all** of the following requirements must be met:
 

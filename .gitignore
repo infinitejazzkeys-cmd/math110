@@ -25,3 +25,7 @@ mail.cred.xml
 
 # marks the last commit the class was emailed about
 .last-emailed
+
+# Passwords never belong in this public repo
+*PASSWORD*
+*password*
